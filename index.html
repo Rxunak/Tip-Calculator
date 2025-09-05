@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Frontend Mentor | Tip calculator app</title>
+  </head>
+  <body>
+    <main>
+      <header class="app-Header">
+        <p class="logo">
+          SPLI <br />
+          TTER
+        </p>
+      </header>
+      <section class="calculator">
+        <div class="userInput">
+          <form id="tipCalculator">
+            <div class="inputIcon">
+              <label for="billInput" class="formLabel">Bill</label><br />
+              <img src="images/icon-dollar.svg" alt="" class="dollarSign" />
+              <input
+                type="number"
+                id="billInput"
+                name="billInput"
+                placeholder="0"
+                class="placeholder"
+              />
+            </div>
+            <div class="tipSelection">
+              <label for="tip" class="formLabel">Select Tip %</label>
+              <div class="tipBlocks">
+                <button class="gridItem gridOne" type="button">5%</button>
+                <button class="gridItem gridTwo" type="button">10%</button>
+                <button class="gridItem gridThree" type="button">15%</button>
+                <button class="gridItem gridFour" type="button">25%</button>
+                <button class="gridItem gridFive" type="button">50%</button>
+                <div class=" gridSix">
+                  <input
+                    type="text"
+                    placeholder="Custom"
+                    id="tip"
+                    class="customTip"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="peopleCount">
+              <label for="numberOfPeople" class="formLabel"
+                >Number of People</label
+              ><br />
+              <img src="images/icon-person.svg" alt="" />
+              <input
+                type="number"
+                id="numberOfPeople"
+                name="numberOfPeople"
+                placeholder="0"
+                class="placeholder"
+              />
+            </div>
+          </form>
+        </div>
+        <div class="totalAmount"></div>
+      </section>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>

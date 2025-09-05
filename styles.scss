@@ -1,0 +1,162 @@
+@import "colors.scss";
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  font-family: "Space Mono", serif;
+}
+
+main {
+  background-color: $Grey200;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5rem;
+}
+
+.app-Header {
+  height: auto;
+  font-size: 1.3rem;
+  letter-spacing: 0.5rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.logo {
+  margin: 0;
+  color: $Grey600;
+}
+
+.calculator {
+  height: 28rem;
+  width: 55rem;
+  background-color: $White;
+  border-radius: 1.5rem;
+  display: flex;
+  flex-direction: row;
+  //   outline: 2px solid brown;
+}
+
+.userInput {
+  height: auto;
+  width: 50rem;
+  border-top-left-radius: 1.5rem;
+  border-bottom-left-radius: 1.5rem;
+  //   outline: 2px solid black;
+  padding: 2rem;
+}
+
+#tipCalculator {
+  //   outline: 2px solid black;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  //   justify-content: space-around;
+  gap: 2rem;
+}
+
+.totalAmount {
+  //   outline: 2px solid red;
+  height: 28rem;
+  width: 50rem;
+  border-bottom-right-radius: 1.5rem;
+  border-top-right-radius: 1.5rem;
+}
+
+.inputIcon {
+  //   outline: 2px solid brown;
+  position: relative;
+}
+
+.formLabel {
+  font-size: 1rem;
+  color: $Grey500;
+  font-weight: bold;
+}
+
+.dollarSign {
+  position: absolute;
+  padding: 21px 20px 6px;
+  width: 0.6rem;
+}
+
+#billInput {
+  padding-right: 15px;
+  text-align: right;
+  height: 2.5rem;
+  border-radius: 5px;
+  width: 25rem;
+  border: none;
+  background-color: $Grey50;
+  font-size: 1.2rem;
+  font-family: "Space Mono", serif;
+  color: $Green900;
+  font-weight: 520;
+  margin-top: 0.5rem;
+}
+
+.placeholder::placeholder {
+  color: $Grey400;
+  font-size: 1.2rem;
+}
+
+.peopleCount {
+  //   outline: 2px solid darkcyan;
+  position: relative;
+}
+
+.peopleCount img {
+  position: absolute;
+  padding: 1px 6px;
+}
+
+#numberOfPeople {
+  @extend #billInput;
+}
+
+.tipBlocks {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  row-gap: 20px;
+  margin-top: 0.5rem;
+}
+
+.gridItem {
+  width: 7rem;
+  height: 3rem;
+  //   outline: 2px solid red;
+  border: none;
+  border-radius: 5px;
+  background-color: $Green900;
+  color: $White;
+  font-size: 1.5rem;
+  font-family: "Space Mono", serif;
+  font-weight: 600;
+}
+
+.customTip {
+  width: 7rem;
+  height: 3rem;
+  padding: 0px;
+  margin: 0px;
+  background-color: $Grey50;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.6rem;
+  font-family: "Space Mono", serif;
+  font-weight: 600;
+  text-align: center;
+}
+
+.customTip::placeholder{
+    color: $Grey500;
+}

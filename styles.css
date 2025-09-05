@@ -1,0 +1,157 @@
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  font-family: "Space Mono", serif;
+}
+
+main {
+  background-color: hsl(185, 41%, 84%);
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5rem;
+}
+
+.app-Header {
+  height: auto;
+  font-size: 1.3rem;
+  letter-spacing: 0.5rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+.logo {
+  margin: 0;
+  color: #3D6666;
+}
+
+.calculator {
+  height: 28rem;
+  width: 55rem;
+  background-color: hsl(0, 100%, 100%);
+  border-radius: 1.5rem;
+  display: flex;
+  flex-direction: row;
+}
+
+.userInput {
+  height: auto;
+  width: 50rem;
+  border-top-left-radius: 1.5rem;
+  border-bottom-left-radius: 1.5rem;
+  padding: 2rem;
+}
+
+#tipCalculator {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.totalAmount {
+  height: 28rem;
+  width: 50rem;
+  border-bottom-right-radius: 1.5rem;
+  border-top-right-radius: 1.5rem;
+}
+
+.inputIcon {
+  position: relative;
+}
+
+.formLabel {
+  font-size: 1rem;
+  color: hsl(186, 14%, 43%);
+  font-weight: bold;
+}
+
+.dollarSign {
+  position: absolute;
+  padding: 21px 20px 6px;
+  width: 0.6rem;
+}
+
+#billInput, #numberOfPeople {
+  padding-right: 15px;
+  text-align: right;
+  height: 2.5rem;
+  border-radius: 5px;
+  width: 25rem;
+  border: none;
+  background-color: hsl(189, 47%, 97%);
+  font-size: 1.2rem;
+  font-family: "Space Mono", serif;
+  color: hsl(183, 100%, 15%);
+  font-weight: 520;
+  margin-top: 0.5rem;
+}
+
+.placeholder::-moz-placeholder {
+  color: hsl(184, 14%, 56%);
+  font-size: 1.2rem;
+}
+
+.placeholder::placeholder {
+  color: hsl(184, 14%, 56%);
+  font-size: 1.2rem;
+}
+
+.peopleCount {
+  position: relative;
+}
+
+.peopleCount img {
+  position: absolute;
+  padding: 1px 6px;
+}
+
+.tipBlocks {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  row-gap: 20px;
+  margin-top: 0.5rem;
+}
+
+.gridItem {
+  width: 7rem;
+  height: 3rem;
+  border: none;
+  border-radius: 5px;
+  background-color: hsl(183, 100%, 15%);
+  color: hsl(0, 100%, 100%);
+  font-size: 1.5rem;
+  font-family: "Space Mono", serif;
+  font-weight: 600;
+}
+
+.customTip {
+  width: 7rem;
+  height: 3rem;
+  padding: 0px;
+  margin: 0px;
+  background-color: hsl(189, 47%, 97%);
+  border: none;
+  border-radius: 5px;
+  font-size: 1.6rem;
+  font-family: "Space Mono", serif;
+  font-weight: 600;
+  text-align: center;
+}
+
+.customTip::-moz-placeholder {
+  color: hsl(186, 14%, 43%);
+}
+
+.customTip::placeholder {
+  color: hsl(186, 14%, 43%);
+}/*# sourceMappingURL=styles.css.map */
