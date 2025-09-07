@@ -96,6 +96,7 @@ resetButton.addEventListener("click", (event) => {
     testTwo = "";
     testThree = "";
     document.querySelector(".activeColor")?.classList.remove("activeColor");
+    event.target.style.cursor = "no-drop";
   }
 });
 
