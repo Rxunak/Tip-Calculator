@@ -37,7 +37,7 @@ main {
 }
 
 .calculator {
-  height: 27rem;
+  height: 28rem;
   width: 55rem;
   background-color: $White;
   border-radius: 1.5rem;
@@ -47,7 +47,7 @@ main {
 
 .userInput {
   height: auto;
-  width: 50rem;
+  width: 100%;
   border-top-left-radius: 1.5rem;
   border-bottom-left-radius: 1.5rem;
   padding: 2rem;
@@ -55,16 +55,10 @@ main {
 
 #tipCalculator {
   height: 100%;
+  width: 100%;
   display: flex;
   flex-direction: column;
-  gap: 2rem;
-}
-
-.totalAmount {
-  height: 28rem;
-  width: 50rem;
-  border-bottom-right-radius: 1.5rem;
-  border-top-right-radius: 1.5rem;
+  gap: 2.3rem;
 }
 
 .inputIcon {
@@ -94,7 +88,7 @@ main {
   text-align: right;
   height: 2.5rem;
   border-radius: 5px;
-  width: 25rem;
+  width: 23rem;
   border: none;
   background-color: $Grey50;
   font-size: 1.2rem;
@@ -102,6 +96,14 @@ main {
   color: $Green900;
   font-weight: 520;
   margin-top: 0.5rem;
+
+  &:hover {
+    cursor: pointer;
+  }
+  &:focus {
+    outline: 2px solid $Green200;
+    caret-color: $Green200;
+  }
 }
 
 .placeholder::placeholder {
@@ -110,6 +112,7 @@ main {
 }
 
 .peopleCount {
+  // outline: 2px solid black;
   position: relative;
 }
 
@@ -126,7 +129,7 @@ main {
 }
 
 .gridItem {
-  width: auto;
+  width: 7rem;
   height: 3rem;
   border: none;
   border-radius: 5px;
@@ -135,10 +138,21 @@ main {
   font-size: 1.2rem;
   font-family: "Space Mono", serif;
   font-weight: 600;
+  &:hover {
+    // background-color: $Green400;
+    // color: $Green900;
+    cursor: pointer;
+  }
+  // outline: 2px solid red;
 }
 
+.active {
+  background-color: $Green400;
+}
+
+
 .customTip {
-  width: 8rem;
+  width: 5.5rem;
   height: 3rem;
   padding: 0px;
   margin: 0px;
@@ -148,10 +162,113 @@ main {
   font-size: 1.2rem;
   font-family: "Space Mono", serif;
   font-weight: 600;
-  text-align: center;
+  text-align: end;
+  padding-right: 1.5rem;
   color: $Green900;
+  &:hover {
+    cursor: pointer;
+  }
+  &:focus {
+    outline: 2px solid $Green200;
+    caret-color: $Green200;
+  }
 }
 
 .customTip::placeholder {
   color: $Grey500;
+}
+
+.totalAmount {
+  height: auto;
+  width: 100%;
+  border-bottom-right-radius: 1.5rem;
+  border-top-right-radius: 1.5rem;
+  padding: 2rem;
+  padding-left: 0;
+}
+
+.mainContainer {
+  width: auto;
+  height: 20rem;
+  background-color: $Green900;
+  border-radius: 1rem;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  padding: 2rem;
+}
+
+.totalInformation {
+  height: auto;
+  // outline: 2px solid black;
+}
+
+.resetButtonContainer {
+  height: auto;
+}
+
+.resetButton {
+  width: 100%;
+  height: 2.5rem;
+  background-color: #085c61;
+  border: none;
+  border-radius: 5px;
+  font-family: "Space Mono", serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: $Green900;
+
+}
+
+.activeColor{
+  background-color: $Green400;
+}
+
+.tipAmount {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  // outline: 2px solid red;
+  height: 4.5rem;
+}
+
+.total {
+  @extend .tipAmount;
+}
+
+.totalText {
+  color: $White;
+  font-family: "Space Mono", serif;
+  font-size: 1rem;
+  margin: 0;
+  font-weight: 600;
+  line-height: 110%;
+}
+
+.secondaryText {
+  color: $Grey400;
+  font-size: 0.7rem;
+}
+
+.amount {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: $Green400;
+}
+
+.errorHandler {
+  // outline: 2px solid red;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+#errorText {
+  color: $Error;
+  font-weight: bold;
+  font-family: "Space Mono", serif;
+}
+
+#numberOfPeople.errorBoundary {
+  outline: 2px solid $Error;
 }

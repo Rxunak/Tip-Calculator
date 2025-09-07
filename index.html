@@ -46,11 +46,21 @@
             <div class="tipSelection">
               <label for="tip" class="formLabel">Select Tip %</label>
               <div class="tipBlocks">
-                <button class="gridItem gridOne" type="button">5%</button>
-                <button class="gridItem gridTwo" type="button">10%</button>
-                <button class="gridItem gridThree" type="button">15%</button>
-                <button class="gridItem gridFour" type="button">25%</button>
-                <button class="gridItem gridFive" type="button">50%</button>
+                <button class="gridItem gridOne" type="button" id="tipButton">
+                  5%
+                </button>
+                <button class="gridItem gridTwo" type="button" id="tipButton">
+                  10%
+                </button>
+                <button class="gridItem gridThree" type="button" id="tipButton">
+                  15%
+                </button>
+                <button class="gridItem gridFour" type="button" id="tipButton">
+                  25%
+                </button>
+                <button class="gridItem gridFive" type="button" id="tipButton">
+                  50%
+                </button>
                 <div class="gridSix">
                   <input
                     type="text"
@@ -63,21 +73,45 @@
             </div>
 
             <div class="peopleCount">
-              <label for="numberOfPeople" class="formLabel"
-                >Number of People</label
-              ><br />
-              <img src="images/icon-person.svg" alt="" class="userSign"/>
+              <div class="errorHandler">
+                <label for="numberOfPeople" class="formLabel"
+                  >Number of People</label
+                >
+                <span id="errorText"></span>
+              </div>
+              <img src="images/icon-person.svg" alt="" class="userSign" />
               <input
                 type="number"
                 id="numberOfPeople"
                 name="numberOfPeople"
                 placeholder="0"
                 class="placeholder"
+                value=""
               />
             </div>
           </form>
         </div>
-        <div class="totalAmount"></div>
+        <div class="totalAmount">
+          <div class="mainContainer">
+            <div class="totalInformation">
+              <div class="tipAmount">
+                <p class="totalText">
+                  Tip Amount <br /><span class="secondaryText">/ person</span>
+                </p>
+                <h1 class="amount" id="tipTotal">$0.00</h1>
+              </div>
+              <div class="total">
+                <p class="totalText">
+                  Total <br /><span class="secondaryText">/ person</span>
+                </p>
+                <h1 class="amount" id="total">$0.00</h1>
+              </div>
+            </div>
+            <div class="resetButtonContainer">
+              <button type="button" class="resetButton" id="resetBTN">RESET</button>
+            </div>
+          </div>
+        </div>
       </section>
     </main>
     <script src="index.js"></script>
