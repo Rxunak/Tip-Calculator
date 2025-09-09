@@ -102,7 +102,7 @@ main {
   }
   &:focus {
     outline: 2px solid $Green200;
-    caret-color: $Green200;
+    // caret-color: $Green200;
   }
 }
 
@@ -149,7 +149,6 @@ main {
 .active {
   background-color: $Green400;
 }
-
 
 .customTip {
   width: 5.5rem;
@@ -217,10 +216,9 @@ main {
   font-size: 1rem;
   font-weight: 600;
   color: $Green900;
-
 }
 
-.activeColor{
+.activeColor {
   background-color: $Green400;
 }
 
@@ -263,12 +261,18 @@ main {
   justify-content: space-between;
 }
 
-#errorText {
+.errorText {
   color: $Error;
   font-weight: bold;
   font-family: "Space Mono", serif;
 }
 
-#numberOfPeople.errorBoundary {
-  outline: 2px solid $Error;
+.errorBoundary {
+  outline: 2px solid $Error !important;
+}
+
+#customMessage {
+  color: $Error;
+  font-weight: bold;
+  font-family: "Space Mono", serif;
 }

@@ -1,5 +1,6 @@
 //Function for checking the people
-const errorMessage = document.getElementById("errorText");
+const errorMessageUser = document.getElementById("errorUser");
+const errorMessageBill = document.getElementById("errorBill");
 const peopleInput = document.getElementById("numberOfPeople");
 const tipButtons = document.querySelectorAll(".gridItem");
 const tipData = document.getElementById("tipTotal");
@@ -7,19 +8,45 @@ const totalData = document.getElementById("total");
 const resetButton = document.querySelector(".resetButton");
 const billInputValue = document.getElementById("billInput");
 const customTip = document.getElementById("tip");
+const customTopMessage = document.getElementById("customMessage");
 
-document.getElementById("numberOfPeople").addEventListener("input", (event) => {
-  const numberPeople = Number(event.target.value);
+function errorMessageValidation(event) {
+  const inputClass =
+    event.target.classList.contains("placeholder") ||
+    event.target.classList.contains("billInputt");
 
-  test = Number(event.target.value);
-  if (numberPeople === 0) {
-    errorMessage.textContent = "Cant't be zero";
-    peopleInput.classList.add("errorBoundary");
-  } else if (numberPeople !== 0) {
-    errorMessage.textContent = "";
-    peopleInput.classList.remove("errorBoundary");
+  const currentSpan = event.target.parentElement.querySelector("span");
+  const inputValue = Number(event.target.value);
+
+  const billInput = event.target.classList.contains("billInputt");
+  const numberOfUser = event.target.classList.contains("placeholder");
+
+  if (inputClass === true && inputValue === 0) {
+    event.target.classList.add("errorBoundary");
+    currentSpan.textContent = "Can't be zero";
+    currentSpan.classList.add("errorText");
+  } else if (inputValue !== 0) {
+    currentSpan.textContent = "";
+    currentSpan.classList.remove("errorText");
+    event.target.classList.remove("errorBoundary");
   }
-});
+
+  if (billInput === true && inputValue > 10000) {
+    event.target.classList.add("errorBoundary");
+    currentSpan.textContent = "Can't be more than $10000";
+    currentSpan.classList.add("errorText");
+  }
+
+  if (numberOfUser === true && inputValue > 50) {
+    event.target.classList.add("errorBoundary");
+    currentSpan.textContent = "Can't be more than 50";
+    currentSpan.classList.add("errorText");
+  }
+}
+
+peopleInput.addEventListener("input", errorMessageValidation);
+
+billInputValue.addEventListener("input", errorMessageValidation);
 
 //Calculating tips and total
 let testOne;
@@ -105,5 +132,17 @@ resetButton.addEventListener("mouseover", (event) => {
     event.target.style.cursor = "no-drop";
   } else {
     event.target.style.cursor = "pointer";
+  }
+});
+
+//custom form validation
+
+customTip.addEventListener("input", (event) => {
+  if (event.target.value > 100) {
+    customTopMessage.textContent = "Invalid";
+    event.target.classList.add("errorBoundary");
+  } else {
+    customTopMessage.textContent = "";
+    event.target.classList.remove("errorBoundary");
   }
 });

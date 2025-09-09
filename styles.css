@@ -99,7 +99,6 @@ main {
 }
 #billInput:focus, #numberOfPeople:focus {
   outline: 2px solid #9FE8DF;
-  caret-color: #9FE8DF;
 }
 
 .placeholder::-moz-placeholder {
@@ -252,12 +251,18 @@ main {
   justify-content: space-between;
 }
 
-#errorText {
+.errorText {
   color: #E17052;
   font-weight: bold;
   font-family: "Space Mono", serif;
 }
 
-#numberOfPeople.errorBoundary {
-  outline: 2px solid #E17052;
+.errorBoundary {
+  outline: 2px solid #E17052 !important;
+}
+
+#customMessage {
+  color: #E17052;
+  font-weight: bold;
+  font-family: "Space Mono", serif;
 }/*# sourceMappingURL=styles.css.map */

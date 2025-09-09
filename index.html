@@ -33,14 +33,17 @@
         <div class="userInput">
           <form id="tipCalculator">
             <div class="inputIcon">
-              <label for="billInput" class="formLabel">Bill</label><br />
+              <div class="errorHandler">
+                <label for="billInput" class="formLabel">Bill</label><br />
+                <span id="errorBill"></span>
+              </div>
               <img src="images/icon-dollar.svg" alt="" class="inputSign" />
               <input
                 type="number"
                 id="billInput"
                 name="billInput"
                 placeholder="0"
-                class="placeholder"
+                class="billInputt"
               />
             </div>
             <div class="tipSelection">
@@ -63,11 +66,12 @@
                 </button>
                 <div class="gridSix">
                   <input
-                    type="text"
+                    type="number"
                     placeholder="Custom"
                     id="tip"
                     class="customTip"
                   />
+                  <span id="customMessage"></span>
                 </div>
               </div>
             </div>
@@ -77,7 +81,7 @@
                 <label for="numberOfPeople" class="formLabel"
                   >Number of People</label
                 >
-                <span id="errorText"></span>
+                <span id="errorUser"></span>
               </div>
               <img src="images/icon-person.svg" alt="" class="userSign" />
               <input
@@ -108,7 +112,9 @@
               </div>
             </div>
             <div class="resetButtonContainer">
-              <button type="button" class="resetButton" id="resetBTN">RESET</button>
+              <button type="button" class="resetButton" id="resetBTN">
+                RESET
+              </button>
             </div>
           </div>
         </div>
