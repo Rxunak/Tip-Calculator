@@ -1,4 +1,3 @@
-//Function for checking the people
 const errorMessageUser = document.getElementById("errorUser");
 const errorMessageBill = document.getElementById("errorBill");
 const peopleInput = document.getElementById("numberOfPeople");
@@ -48,7 +47,6 @@ peopleInput.addEventListener("input", errorMessageValidation);
 
 billInputValue.addEventListener("input", errorMessageValidation);
 
-//Calculating tips and total
 let testOne;
 let testTwo;
 let testThree;
@@ -134,8 +132,6 @@ resetButton.addEventListener("mouseover", (event) => {
     event.target.style.cursor = "pointer";
   }
 });
-
-//custom form validation
 
 customTip.addEventListener("input", (event) => {
   if (event.target.value > 100) {

@@ -48,8 +48,6 @@ main {
 .userInput {
   height: auto;
   width: 100%;
-  border-top-left-radius: 1.5rem;
-  border-bottom-left-radius: 1.5rem;
   padding: 2rem;
 }
 
@@ -102,7 +100,6 @@ main {
   }
   &:focus {
     outline: 2px solid $Green200;
-    // caret-color: $Green200;
   }
 }
 
@@ -112,7 +109,6 @@ main {
 }
 
 .peopleCount {
-  // outline: 2px solid black;
   position: relative;
 }
 
@@ -139,11 +135,8 @@ main {
   font-family: "Space Mono", serif;
   font-weight: 600;
   &:hover {
-    // background-color: $Green400;
-    // color: $Green900;
     cursor: pointer;
   }
-  // outline: 2px solid red;
 }
 
 .active {
@@ -180,8 +173,6 @@ main {
 .totalAmount {
   height: auto;
   width: 100%;
-  border-bottom-right-radius: 1.5rem;
-  border-top-right-radius: 1.5rem;
   padding: 2rem;
   padding-left: 0;
 }
@@ -199,7 +190,6 @@ main {
 
 .totalInformation {
   height: auto;
-  // outline: 2px solid black;
 }
 
 .resetButtonContainer {
@@ -226,7 +216,6 @@ main {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  // outline: 2px solid red;
   height: 4.5rem;
 }
 
@@ -255,7 +244,6 @@ main {
 }
 
 .errorHandler {
-  // outline: 2px solid red;
   display: flex;
   flex-direction: row;
   justify-content: space-between;
@@ -275,4 +263,145 @@ main {
   color: $Error;
   font-weight: bold;
   font-family: "Space Mono", serif;
+}
+
+@media (max-width: 768px) {
+  main {
+    gap: 1rem;
+  }
+
+  .calculator {
+    flex-direction: column;
+    width: 35rem;
+    height: auto;
+  }
+
+  .userInput {
+    display: flex;
+    justify-content: center;
+    width: auto;
+  }
+
+  #tipCalculator {
+    gap: 1rem;
+    width: 28rem;
+  }
+
+  #billInput {
+    width: 26.8rem;
+  }
+
+  .tipBlocks {
+    grid-template-columns: repeat(3, 8.5rem);
+  }
+
+  .gridItem {
+    width: 8.5rem;
+  }
+
+  .customTip {
+    text-align: center;
+    width: 8.5rem;
+    padding: 0;
+  }
+
+  .totalAmount {
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    width: auto;
+    padding-bottom: 2rem;
+  }
+
+  .mainContainer {
+    width: 25rem;
+    height: 12rem;
+  }
+}
+
+@media (max-width: 425px) {
+  body {
+    outline: 2px solid palevioletred;
+  }
+
+  main {
+    outline: 2px solid black;
+    height: auto;
+  }
+
+  .app-Header {
+    margin-top: 1rem;
+  }
+
+  .calculator {
+    display: flex;
+    align-items: center;
+    border-radius: 0;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+    width: 100%;
+    height: auto;
+  }
+
+  #tipCalculator {
+    gap: 2rem;
+    width: 100%;
+  }
+
+  .inputIcon {
+    width: 100%;
+  }
+
+  #billInput {
+    outline: 2px solid black;
+    width: 100%;
+    padding: 0;
+    padding-right: 15px;
+    box-sizing: border-box;
+  }
+
+  .totalText {
+    font-size: clamp(0.7rem, -0.2143rem + 4.5714vw, 1rem);
+  }
+
+  .amount {
+    font-size: clamp(1.5rem, -1.5476rem + 15.2381vw, 2.5rem);
+  }
+
+  .formLabel {
+    font-size: clamp(0.8rem, 0.1905rem + 3.0476vw, 1rem);
+  }
+
+  .tipBlocks {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gridItem {
+    width: 100%;
+    font-size: clamp(1rem, -0.5238rem + 7.619vw, 1.5rem);
+  }
+
+  .customTip {
+    text-align: center;
+    width: 100%;
+    padding: 0;
+  }
+  .totalAmount {
+    padding: 0;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin-right: 2.5rem;
+    margin-left: 2.5rem;
+  }
+
+  .totalAmountCover {
+    width: 100%;
+    padding: 2rem;
+    padding-top: 0;
+  }
+
+  .mainContainer {
+    width: auto;
+  }
 }
